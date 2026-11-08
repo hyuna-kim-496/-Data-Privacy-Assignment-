@@ -1,3 +1,5 @@
+import numpy as np  
+
 def objective(Q_hat, Q, P, C):
     """
     Q_hat: 예측 구매자 수 (의사결정 변수)
