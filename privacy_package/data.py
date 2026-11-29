@@ -43,3 +43,4 @@ data_processed['y'] = data['y']
 # 결과 확인
 data_processed.head()
 data_processed.columns #62개 독립변수 + 1개 종속변수 = 63개 컬럼
+
